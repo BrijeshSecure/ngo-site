@@ -1,0 +1,1 @@
+{"name":"ngo-website","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"next":"^15","react":"^19","react-dom":"^19"},"devDependencies":{"@tailwindcss/postcss":"^4.3.5","@types/node":"^26.6.12","@types/react":"^19.3.3","tailwindcss":"^4.3.5","typescript":"^5.9.3"}}
